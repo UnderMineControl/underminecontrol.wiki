@@ -75,3 +75,46 @@ namespace MyFirstMod
 
 ## Other Examples
 There are 2 handy mod example libraries included in this repository. [ExampleMod](https://github.com/calico-crusade/underminecontrol/blob/master/UnderMineControl.Mods.Example/ExampleMod.cs) which is the mod that comes pre-installed with UnderMineControl and [Cheat Menu](https://github.com/calico-crusade/underminecontrol/blob/master/UnderMineControl.Mods.CheatMenu/CheatMenuMod.cs) which adds some cheaty keybinds to the game that I was using to test the functionality of the game!
+
+## Publishing
+To publish your mod and have it work with UnderMineControl once it's installed you will need to create a *.umcmod.json file that lets the API know it needs to load your mod. The file can be named anything as long as it has .umcmod.json as the extension. Here is what the mod file looks like:
+```JSON
+{
+	//This is the name of your mod
+	"Name": "Example Mod",
+	//This is a description of your mod
+	"TagLine": "Adds an example mod to the game",
+	//This is your name
+	"Author": "calico-crusade",
+	"Versions": {
+		//This is the current version of your mod
+		"Mod": "1.0.0.0",
+		//This is the version of the game your mod supports
+		"Game": "0.7.1.6",
+		//This is the version of the API your mod supports
+		"Api": "1.0.0.0"
+	},
+	//This is the list of all of the files that contain "IMod" implementations in them
+	"EntryFiles": [
+		"UnderMineControl.Mods.Example.dll"
+	],
+	//This is the URL to the home page for your mod
+	"Url": "https://github.com/calico-crusade/UnderMineControl"
+}
+```
+
+### Important notes
+The "EntryFiles" field is the most important one as it tells the Mod API what DLL to load and in what order. This locations of these files correspond to the location of the JSON file. 
+
+The Versions aspect of the file does nothing for right now. This is for a future implementation to check for dependencies and different game/api versions. 
+
+### Packaging up all of your files
+To distribute your mod, I would suggest zipping up your libraries and json files as if they are to be installed from the root game directory. Since the mod files should go in the "Mods" folder this would look something like:
+```
+Mods\YourUniqueModName\YourModName.umcmod.json
+Mods\YourUniqueModName\YourModName.dll
+Mods\YourUniqueModName\Assets\SomeImage.png
+```
+That way to install your mod, someone just has to extract it into the root directory of the game.
+
+Hopefully all of this confusion will go away once I get NexusMods and Vortex working correctly.
