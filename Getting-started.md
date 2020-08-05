@@ -1,9 +1,14 @@
 # Manual Installation
+Installing UnderMineControl is pretty simple. It also comes with an Example mod pre-installed so you can check if it's working.
 1. Download the latest release of [UnderMineControl](https://github.com/calico-crusade/underminecontrol/releases/)
 2. Extract the contents of the release into the root directory of your game
 3. Install any mods into the Mods folder
 4. Run the game
-5. Profit ?????
+5. Load up a game save
+
+Once you've loaded a game save, if you hit F11 on your keyboard you should see your HP get halved. If it did, you have successfully installed UnderMineControl! If not you can check out the [troubleshooting](https://github.com/calico-crusade/underminecontrol/wiki/Getting-started#troubleshooting) section below.
+
+To install a mod, just drop all of the files that come with the mod inside the "Mods" folder in the root of your game. To uninstall a mod, just remove the mods files from the same folder. I hope to automate this soon with [NexusMods](https://www.nexusmods.com/undermine/) and [Vortex](https://www.nexusmods.com/about/vortex/?)
 
 # Automated Installation
 Coming soon...
