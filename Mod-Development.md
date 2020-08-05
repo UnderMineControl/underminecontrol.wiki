@@ -1,12 +1,15 @@
 # Getting started
+## Assumptions
 This tutorial assumes you have basic knowledge of C# and features of visual studio (2017+), if not here are some resources you should check out:
 * [C# Introduction](https://docs.microsoft.com/en-us/dotnet/csharp/tutorials/intro-to-csharp/)
 * [Visual Studio Introduction](https://visualstudio.microsoft.com/vs/getting-started/)
 
 It also assumes you have already installed UnderMineControl and have it working with the Example plugin that comes pre-installed, if not you can check out the tutorial for that [here](https://github.com/calico-crusade/underminecontrol/wiki/Getting-started#manual-installation)
 
+## Notes
 Mods can either be made in .net framework 4.6.1+ or .net standard 2.0, there isn't much of a difference between which you develop against, however, I would suggest .net standard.
 
+## Setup
 Here are the steps to get you started making your first mod in UnderMineControl:
 1) Create a new class library project (.net standard or .net framework 4.6.1), I'm calling mine "MyFirstMod"
 2) Add the following references to the project
@@ -41,6 +44,7 @@ public class SomeMod : IMod
 ```
 7) Then start writing your mod! 
 
+## Result
 In the end you should have something that looks like this:
 ```CSharp
 using UnderMineControl.API;
@@ -69,4 +73,5 @@ namespace MyFirstMod
 }
 ```
 
+## Other Examples
 There are 2 handy mod example libraries included in this repository. [ExampleMod](https://github.com/calico-crusade/underminecontrol/blob/master/UnderMineControl.Mods.Example/ExampleMod.cs) which is the mod that comes pre-installed with UnderMineControl and [Cheat Menu](https://github.com/calico-crusade/underminecontrol/blob/master/UnderMineControl.Mods.CheatMenu/CheatMenuMod.cs) which adds some cheaty keybinds to the game that I was using to test the functionality of the game!
