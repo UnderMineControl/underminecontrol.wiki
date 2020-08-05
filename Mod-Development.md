@@ -104,7 +104,7 @@ To publish your mod and have it work with UnderMineControl once it's installed y
 ```
 
 ### Important notes
-The "EntryFiles" field is the most important one as it tells the Mod API what DLL to load and in what order. This locations of these files correspond to the location of the JSON file. 
+The "EntryFiles" field is the most important one as it tells the Mod API what DLL to load and in what order. The locations of these files correspond to the location of the JSON file. 
 
 The Versions aspect of the file does nothing for right now. This is for a future implementation to check for dependencies and different game/api versions. 
 
