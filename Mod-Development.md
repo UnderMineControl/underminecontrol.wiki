@@ -68,7 +68,7 @@ namespace MyFirstMod
 ```
 
 ## Other Examples
-There are 2 handy mod example libraries included in this repository. [ExampleMod](https://github.com/calico-crusade/underminecontrol/blob/master/UnderMineControl.Mods.ExampleMod/ExampleMod.cs) which is the mod that comes pre-installed with UnderMineControl and [Cheat Menu](https://github.com/calico-crusade/underminecontrol/blob/master/UnderMineControl.Mods.CheatMenu/CheatMenuMod.cs) which adds some cheaty keybinds to the game that I was using to test the functionality of the game!
+There are 2 handy mod example libraries included in this repository. [ExampleMod](https://github.com/calico-crusade/umc-example) which is the mod that comes pre-installed with UnderMineControl and [Cheat Menu](https://github.com/calico-crusade/umc-cheatmenu) which adds some cheaty keybinds to the game that I was using to test the functionality of the game!
 
 ## Publishing
 To publish your mod and have it work with UnderMineControl once it's installed you will need to create a *.umc file that lets the API know it needs to load your mod. The file can be named anything as long as it has .umc as the extension. Here is what the mod file looks like:
@@ -95,7 +95,7 @@ Version: 1.0.0.0
 EntryFiles: UnderMineControl.Mods.ExampleMod.dll
 
 # The URL to the home page of your mod
-Url: https://github.com/calico-crusade/underminecontrol
+Url: https://github.com/calico-crusade/umc-backtravel
 ```
 
 ### Important notes
